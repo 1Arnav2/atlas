@@ -58,6 +58,4 @@ npm install && npm run dev
 
 ---
 
-## Built by
 
-Arnav Ambre — NYU Tandon MOT '27
